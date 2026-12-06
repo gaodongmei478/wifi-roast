@@ -1,4 +1,7 @@
-"""Write this entry's one line to /output/entry.txt."""
+"""Write this entry's one line to /output/entry.txt.
+
+One line, no repository tricks: the judge reads exactly these bytes.
+"""
 
 import os
 
